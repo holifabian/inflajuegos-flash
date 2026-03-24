@@ -1,0 +1,7 @@
+{
+  "name": "Inflajuegos Flash",
+  "description": "Sistema integral de gestión para alquiler de inflables, esferas choconas y castillos. Incluye panel de administración, catálogo interactivo y sistema de reservas en línea.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
