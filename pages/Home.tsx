@@ -105,7 +105,7 @@ const Home: React.FC<HomeProps> = ({ products }) => {
               <div className="flex items-center justify-between pt-4 border-t border-slate-50">
                 <div className="flex flex-col">
                   <span className="text-[10px] text-slate-400 font-bold uppercase tracking-widest">Desde</span>
-                  <span className="text-2xl font-black text-orange-500">$25<span className="text-xs text-slate-400 font-medium">/h</span></span>
+                  <span className="text-2xl font-black text-orange-500">$70<span className="text-xs text-slate-400 font-medium">/h</span></span>
                 </div>
                 <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="px-6 py-3 bg-slate-900 text-white text-sm font-bold rounded-xl hover:bg-orange-500 transition-all shadow-lg">Consultar</a>
               </div>
@@ -122,7 +122,7 @@ const Home: React.FC<HomeProps> = ({ products }) => {
               <div className="flex items-center justify-between pt-4 border-t border-slate-50">
                 <div className="flex flex-col">
                   <span className="text-[10px] text-slate-400 font-bold uppercase tracking-widest">Desde</span>
-                  <span className="text-2xl font-black text-orange-500">$30<span className="text-xs text-slate-400 font-medium">/h</span></span>
+                  <span className="text-2xl font-black text-orange-500">$60<span className="text-xs text-slate-400 font-medium">/h</span></span>
                 </div>
                 <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="px-6 py-3 bg-slate-900 text-white text-sm font-bold rounded-xl hover:bg-orange-500 transition-all shadow-lg">Consultar</a>
               </div>
@@ -139,7 +139,7 @@ const Home: React.FC<HomeProps> = ({ products }) => {
               <div className="flex items-center justify-between pt-4 border-t border-slate-50">
                 <div className="flex flex-col">
                   <span className="text-[10px] text-slate-400 font-bold uppercase tracking-widest">Desde</span>
-                  <span className="text-2xl font-black text-orange-500">$20<span className="text-xs text-slate-400 font-medium">/h</span></span>
+                  <span className="text-2xl font-black text-orange-500">$50<span className="text-xs text-slate-400 font-medium">/h</span></span>
                 </div>
                 <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="px-6 py-3 bg-slate-900 text-white text-sm font-bold rounded-xl hover:bg-orange-500 transition-all shadow-lg">Consultar</a>
               </div>
